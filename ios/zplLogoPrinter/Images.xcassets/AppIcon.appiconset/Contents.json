@@ -1,0 +1,86 @@
+{
+  "images": [
+    {
+      "filename": "Icon-60@2x.png",
+      "idiom": "universal",
+      "scale": "1x",
+      "size": "120x120"
+    },
+    {
+      "filename": "Icon-60@3x.png",
+      "idiom": "universal",
+      "scale": "1x",
+      "size": "180x180"
+    },
+    {
+      "filename": "Icon-76@2x.png",
+      "idiom": "universal",
+      "scale": "1x",
+      "size": "152x152"
+    },
+    {
+      "filename": "Icon-83.5@2x.png",
+      "idiom": "universal",
+      "scale": "1x",
+      "size": "167x167"
+    },
+    {
+      "filename": "Icon-App-120x120@1x.png",
+      "idiom": "universal",
+      "scale": "1x",
+      "size": "120x120"
+    },
+    {
+      "filename": "Icon-App-120x120@2x.png",
+      "idiom": "universal",
+      "scale": "1x",
+      "size": "120x120"
+    },
+    {
+      "filename": "Icon-App-120x120@3x.png",
+      "idiom": "universal",
+      "scale": "1x",
+      "size": "120x120"
+    },
+    {
+      "filename": "Icon-App-152x152@1x.png",
+      "idiom": "universal",
+      "scale": "1x",
+      "size": "152x152"
+    },
+    {
+      "filename": "Icon-App-152x152@2x.png",
+      "idiom": "universal",
+      "scale": "1x",
+      "size": "152x152"
+    },
+    {
+      "filename": "Icon-App-152x152@3x.png",
+      "idiom": "universal",
+      "scale": "1x",
+      "size": "152x152"
+    },
+    {
+      "filename": "Icon-App-167x167@1x.png",
+      "idiom": "universal",
+      "scale": "1x",
+      "size": "167x167"
+    },
+    {
+      "filename": "Icon-App-167x167@2x.png",
+      "idiom": "universal",
+      "scale": "1x",
+      "size": "167x167"
+    },
+    {
+      "filename": "Icon-App-180x180@1x.png",
+      "idiom": "universal",
+      "scale": "1x",
+      "size": "180x180"
+    }
+  ],
+  "info": {
+    "author": "xcode",
+    "version": 1
+  }
+}
